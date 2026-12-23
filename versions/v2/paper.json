@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75288,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e3b83f15a8f5c1d53c45513b412573fdd225d7c7dd872659a36f5897833ed6b4",
+      "sha256": "e3b83f15a8f5c1d53c45513b412573fdd225d7c7dd872659a36f5897833ed6b4"
+    },
+    "source": {
+      "bytes": 8791,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a830af6d970b3672ca181581e1f85e11b7b1d0122ed4df77bf49b4ce3aaeffe6",
+      "sha256": "a830af6d970b3672ca181581e1f85e11b7b1d0122ed4df77bf49b4ce3aaeffe6"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Counting labellings gives a minimum of three cells at order 25 for the Cayley table problem of Chernev and Chernev (arXiv:2611.25532v1, Section 6, p. 7). Three products can force an element of order 25. Any two entries admit equally many labellings in the two groups. More generally, for abelian groups of order n, the counts agree on any k entries if each prime divisor of n exceeds 2^k. At order 25, if all observations must be on the diagonal and identify every labelled group, the minimum is 21.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75288,
+      "sha256": "e3b83f15a8f5c1d53c45513b412573fdd225d7c7dd872659a36f5897833ed6b4",
+      "url": "/api/v1/collected-papers/chernev-chernev-2026-cayley-order-25/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T12:11:46.467909014Z",
+    "record": "chernev-chernev-2026-cayley-order-25",
+    "repository_name": "10.5281-zenodo.25564170-three-cells-are-optimal-for-chernev-and-chernev-s-cayley-table-problem-at",
+    "source": {
+      "bytes": 8791,
+      "sha256": "a830af6d970b3672ca181581e1f85e11b7b1d0122ed4df77bf49b4ce3aaeffe6",
+      "url": "/api/v1/collected-papers/chernev-chernev-2026-cayley-order-25/files/source?version=2"
+    },
+    "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T12:11:46.467909014Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "chernev-chernev-2026-cayley-order-25"
+  }
+}

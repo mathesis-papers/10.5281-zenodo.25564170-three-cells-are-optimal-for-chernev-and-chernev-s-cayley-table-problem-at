@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "On labels $0,\\ldots,24$, the least number of Cayley table entries\nidentifying a group up to isomorphism under a common labelling of\nrows, columns and values is three. The entries\n\\[\n T_{1,1}=2,\\qquad T_{2,2}=4,\\qquad T_{4,2}=6\n\\]\nidentify the cyclic group. Every filling of at most two cells has equally\nmany realizing bijections into $\\mathbb Z/25\\mathbb Z$ and\n$(\\mathbb Z/5\\mathbb Z)^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "Let $n>1$ and $k\\ge 0$ be integers such that every prime divisor\nof $n$ exceeds $2^k$. Fix at most $k$ entries $T_{ij}=h$ on a set of\n$n$ labels. For every abelian group $G$ of order $n$, the number of\nbijections $f$ from the labels to $G$ satisfying $f(i)+f(j)=f(h)$\nfor all these entries is the same.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "For $0\\le k\\le625$, let $b(k)$ be the least number of isomorphism\nclasses of groups realizing any one realizable filling of exactly $k$\nCayley table cells on 25 common labels. Then $b(k)=2$ for $k\\le2$ and\n$b(k)=1$ for $k\\ge3$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "Let $n>1$ and $k\\ge0$ be integers with all prime divisors of $n$ greater\nthan $2^k$. Label an abelian group of order $n$ by a uniformly random\nbijection from a fixed set of $n$ labels. For any fixed strategy making\nat most $k$ adaptive queries to its Cayley table, the distribution of\nthe sequence of queries and answers is independent of the group.\nAt order~25 three queries suffice to give different distributions for\nthe two isomorphism types.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "For each integer $3\\le k\\le475$ there are two realizable $k$-cell\nCayley table fillings on 25 shared labels, one admitting both groups\nof order~25 and the other identifying just the cyclic group.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:chernev-chernev-2026-cayley-order-25:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean"
+      },
+      "lineage": "collected:chernev-chernev-2026-cayley-order-25:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "chernev-chernev-2026-cayley-order-25",
+      "scope": "in_scope",
+      "statement": "Any set of at most fifteen fixed positions in a Cayley table on 25 common\nlabels admits identical entries in some labellings of the cyclic and\nelementary abelian groups. Hence a universal set contains at least\nsixteen positions. Among sets of diagonal positions the minimum\nis exactly 21. Every choice of 21 diagonal positions works.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25",
+      "toolchain": null,
+      "version": 2,
+      "work": "chernev-chernev-2026-cayley-order-25"
+    }
+  ]
+}

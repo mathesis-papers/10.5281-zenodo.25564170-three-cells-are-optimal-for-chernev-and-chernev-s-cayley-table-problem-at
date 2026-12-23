@@ -1,0 +1,338 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Three cells are optimal for Chernev and Chernev's\\
+Cayley table problem at order 25}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Counting labellings gives a minimum of three cells at order~25 for the
+Cayley table problem of Chernev and Chernev (arXiv:2611.25532v1, \S6, p.~7).
+Three products can force an element of order~25. Any two entries admit
+equally many labellings in the two groups. More generally, for abelian
+groups of order $n$, the counts agree on any $k$ entries if each prime
+divisor of $n$ exceeds $2^k$. At order~25, if all observations must be
+on the diagonal and identify every labelled group, the minimum is 21.
+\end{abstract}
+
+\section{Which group does a filling identify?}
+
+Chernev and Chernev list ``computation of the minimal filling for higher
+orders'' among their directions for further research \cite[\S6, p.~7]{CC}.
+Their Table~1 (\S5, p.~7) and the data in OEIS A387855 \cite{OEIS}
+end at order~23. At order~25 the minimum is three. The lower bound
+has a statistical consequence. Even two successive queries, the second
+chosen in light of the first answer, give no information about the
+isomorphism type under a uniform random labelling.
+
+Following \cite[Definition~2, p.~2, and \S4, p.~6]{CC}, let a filling
+on $n$ labels specify a value $T_{ij}=h$ at each of some distinct
+positions $(i,j)$. A realization in a group $G$ is a bijection $f$ from
+the labels to $G$ satisfying $f(i)f(j)=f(h)$ at each specified cell.
+The identity has no prescribed label. A realizable filling identifies a
+group if all groups realizing it are isomorphic.
+
+The labelling convention matters. Wanless and Webb
+\cite[\S1, p.~1]{WW} allow separate injections of rows, columns and
+symbols when embedding partial Latin squares. Villegas
+\cite[Theorem~1, p.~1]{V} also uses three independent maps in comparing
+the multiplication tables of two rings of prime-square order.
+
+\begin{theorem}\label{main}
+On labels $0,\ldots,24$, the least number of Cayley table entries
+identifying a group up to isomorphism under a common labelling of
+rows, columns and values is three. The entries
+\[
+ T_{1,1}=2,\qquad T_{2,2}=4,\qquad T_{4,2}=6
+\]
+identify the cyclic group. Every filling of at most two cells has equally
+many realizing bijections into $\mathbb Z/25\mathbb Z$ and
+$(\mathbb Z/5\mathbb Z)^2$.
+\end{theorem}
+
+\begin{proof}[Proof of the upper bound]
+Addition modulo~25 realizes the displayed entries.
+As in Chernev and Chernev's construction for order nine
+\cite[Proposition~4, p.~5]{CC}, if label~1 denotes $x$, then labels~2
+and~4 denote $x^2$ and $x^4$. Here label~6 denotes $x^6$.
+Distinct labels give $x^6\ne x$, so $x^5$ is not the identity.
+The order of $x$ divides~25 and must therefore be~25.
+\end{proof}
+
+\newpage
+\section{Counting labellings}
+
+Chernev and Chernev test permutations of the labels \cite[\S4, p.~6]{CC}.
+We count assignments algebraically, then exclude all coincidences between
+distinct labels by inclusion--exclusion.
+
+\begin{theorem}\label{count}
+Let $n>1$ and $k\ge 0$ be integers such that every prime divisor
+of $n$ exceeds $2^k$. Fix at most $k$ entries $T_{ij}=h$ on a set of
+$n$ labels. For every abelian group $G$ of order $n$, the number of
+bijections $f$ from the labels to $G$ satisfying $f(i)+f(j)=f(h)$
+for all these entries is the same.
+\end{theorem}
+
+\begin{proof}
+Let $L$ be the set of labels occurring in the entries, $m=|L|$, and
+$D$ the set of unordered pairs of distinct members of $L$.
+For $S\subseteq D$, form an integer matrix $A_S$ with columns indexed
+by $L$. With $e_i$ the unit row at $i$, take the rows
+\[
+ e_i+e_j-e_h \quad (T_{ij}=h),\qquad
+ e_u-e_v \quad (\{u,v\}\in S),
+\]
+choosing either order for each pair. Thus $A_S x=0$ imposes the entries
+and the equalities $x_u=x_v$ in $S$. Labels in a product may repeat.
+
+Every square minor of $A_S$ has absolute value at most $2^k$.
+Split each product row as $(e_i-e_h)+e_j$ and expand by multilinearity.
+Each of the at most $2^k$ determinants has rows restricted from unit
+rows or differences of unit rows. A zero row gives zero. A row with a
+single nonzero entry allows expansion with factor $\pm1$. Otherwise
+every row sums to zero and the columns are dependent. Starting with
+the empty determinant~1, induction bounds each term by one.
+
+Write $r_S$ for the rank over $\mathbb Q$. We claim that the system has
+$n^{m-r_S}$ solutions in $G^L$. For rank zero this is immediate.
+Otherwise, after permuting rows and columns, write
+\[
+ A_S=\begin{pmatrix}B&C\\ F&H\end{pmatrix},\qquad
+ d=\det B\ne0,\qquad B\text{ of size }r_S\times r_S .
+\]
+The minor bound makes $d$ coprime to $n$. Since $nG=0$, an inverse
+of $d$ modulo $n$ acts as an inverse to multiplication by $d$ on $G$.
+Thus for any choice $z$ of the last $m-r_S$ coordinates the first
+coordinates are uniquely determined as $y=-d^{-1}\operatorname{adj}(B)Cz$.
+The remaining equations hold because
+\[
+ dH-F\operatorname{adj}(B)C=0.
+\]
+Indeed each entry is the determinant obtained by bordering $B$ with the
+corresponding row and column, and rank forces it to vanish.
+
+By inclusion--exclusion the number of realizing bijections is
+\begin{equation}\label{formula}
+ (n-m)!\sum_{S\subseteq D}(-1)^{|S|} n^{m-r_S}.
+\end{equation}
+An assignment with a nonempty set $U$ of coincidences contributes
+$\sum_{S\subseteq U}(-1)^{|S|}=0$. Every injective assignment extends in
+$(n-m)!$ ways. This also gives $n!$ for the empty filling.
+\end{proof}
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{main}]
+Apply Theorem~\ref{count} with $n=25$ and $k=2$, since $4<5$.
+A group of order~25 has nontrivial center by the class equation and
+is abelian since the quotient by its center is cyclic.
+If noncyclic, it has exponent five and is a two-dimensional vector space
+over the field of five elements. Thus every realizable filling of at most
+two cells fits both isomorphism types.
+\end{proof}
+
+\newpage
+\section{What the entries reveal}
+
+Chernev and Chernev also propose studying a ``universal filling'' and
+the ``number of nonisomorphic groups of order $n$ when $k$ cells of the
+Cayley table are filled'' \cite[\S6, p.~7]{CC}. Consider the minimum
+of the latter number over realizable fillings at order~25.
+
+\begin{corollary}
+For $0\le k\le625$, let $b(k)$ be the least number of isomorphism
+classes of groups realizing any one realizable filling of exactly $k$
+Cayley table cells on 25 common labels. Then $b(k)=2$ for $k\le2$ and
+$b(k)=1$ for $k\ge3$.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{main} gives the first assertion. For the second, extend its
+three entries by any $k-3$ unused cells of addition modulo~25.
+\end{proof}
+
+A different experiment starts with an unknown table. A query chooses
+a row and column and returns the label at that position.
+
+\begin{corollary}
+Let $n>1$ and $k\ge0$ be integers with all prime divisors of $n$ greater
+than $2^k$. Label an abelian group of order $n$ by a uniformly random
+bijection from a fixed set of $n$ labels. For any fixed strategy making
+at most $k$ adaptive queries to its Cayley table, the distribution of
+the sequence of queries and answers is independent of the group.
+At order~25 three queries suffice to give different distributions for
+the two isomorphism types.
+\end{corollary}
+\begin{proof}
+Fix the strategy's random choices independently of the table.
+A sequence consistent with the strategy occurs precisely when
+the indicated entries hold. Repeated queries add no condition, and
+contradictory answers have probability zero. The count in
+Theorem~\ref{count} divided by $n!$ gives the same probability in each
+group. Averaging over the strategy's choices preserves equality.
+
+At order~25 choose a fixed label for $x$ and query $x^2$, then
+$(x^2)^2$, then $x^4x^2$. The last answer differs from the initial
+label precisely when $x$ has order~25. This has probability $20/25$
+in the cyclic group and zero in the elementary abelian group.
+\end{proof}
+
+\subsection*{How many cells can agree?}
+
+\begin{corollary}
+For each integer $3\le k\le475$ there are two realizable $k$-cell
+Cayley table fillings on 25 shared labels, one admitting both groups
+of order~25 and the other identifying just the cyclic group.
+\end{corollary}
+\begin{proof}
+Dr\'apal \cite[summary and \S2]{Dr} gives a distance construction
+for odd primes. We give the order-25 calculation using balanced digits
+as in Alon \cite[\S1, p.~1]{Alon}. Write residues modulo~25 uniquely
+as $a+5b$ with $-2\le a,b\le2$ and match each to $(a,b)$ modulo five.
+Addition agrees whenever there is no carry from the first digit.
+Sums $-4,-3,3,4$ account for $1+2+2+1=6$ of the 25
+ordered pairs of first coordinates. The other nineteen give no carry.
+Allowing both second coordinates to vary gives $19\cdot25=475$ common
+cells. Choose any $k$ for the first filling. For the second use the
+extension in Corollary~3.
+\end{proof}
+
+Conversely, Ivanyos, Le Gall and Yoshida \cite[Corollary~1, p.~2]{ILY}
+bound the overlap of two nonisomorphic groups of equal finite order $n$
+by $7n^2/9$. At $n=25$ this is less than 487. Thus every realizable
+filling of 487 or more cells identifies a group. These bounds leave
+the range 476 through 486 undecided here.
+
+\newpage
+\section{Fixed positions}
+The test in Corollary~4 can give the same three answers in both
+groups, for instance when the initial label denotes the identity.
+For the universal filling direction of \cite[\S6, p.~7]{CC}, consider
+positions chosen before seeing the table. Call a set of positions
+universal if the entries there identify the group for every labelling.
+
+\begin{corollary}
+Any set of at most fifteen fixed positions in a Cayley table on 25 common
+labels admits identical entries in some labellings of the cyclic and
+elementary abelian groups. Hence a universal set contains at least
+sixteen positions. Among sets of diagonal positions the minimum
+is exactly 21. Every choice of 21 diagonal positions works.
+\end{corollary}
+\begin{proof}
+Use the balanced digits of Corollary~5. The sums agree under this bijection
+whenever the first coordinates sum to a number in $[-2,2]$, since
+there is no carry. In particular any input with $a=0$ works with every
+partner, and any two inputs with $|a|\le1$ work together.
+
+\emph{Arbitrary positions.} While some label occurs as an input in at least two remaining positions,
+give it a distinct pair with $a=0$ and remove all its positions.
+Stop after five such labels. If five were used, at most five positions
+remain. Their at most ten input labels fit into the ten pairs with
+$a=\pm1$.
+
+Otherwise let $r<5$ labels have been used. The remaining positions
+have disjoint input sets, each a singleton or a pair. For up to five
+two-label positions, taking as many as possible, assign one input $a=2$
+and the other $a=-2$, using distinct pairs throughout.
+If five positions were so assigned, at most $25-r-10=15-r$
+input labels remain. If fewer, only singletons remain, at most
+$15-2r$. In either case the unused $15-r$ pairs with $|a|\le1$
+suffice. Extend arbitrarily to a bijection on all labels.
+
+\emph{Diagonal positions.} The diagonal gives the doubling map. In the elementary abelian
+group its fourth iterate is the identity since $16\equiv1\pmod5$.
+In the cyclic group doubling permutes the twenty generators, none
+fixed by its fourth iterate since $25\nmid15$. If two labelled tables
+agree at 21 diagonal positions, only four positions are missing.
+Each can block at most four of the twenty four-step paths starting
+at generators, since doubling is bijective. An unblocked path gives
+a contradiction.
+
+For sharpness on the diagonal, doubling modulo~25 cycles through
+all twenty generators. Indeed $2^{10}\equiv-1$ and $2^4\not\equiv1$
+modulo~25, excluding every proper divisor of 20 as the period.
+Divide this cycle into five consecutive blocks of four. In the
+elementary abelian group the 24 nonzero elements form six cycles of
+length four under doubling, since $2$ has order four modulo~5. Map the five blocks in order within five
+such cycles, match the four nonzero multiples of five in doubling order
+to the sixth, and match the zeros. The tables agree on three diagonal
+positions per block and on all five multiples of five. A common
+permutation moves these twenty agreements to any prescribed twenty
+diagonal positions.
+\end{proof}
+
+\newpage
+\section{Verification and scope}
+In \href{https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyOrder25.lean}{\texttt{ChernevCayleyOrder25.lean}},
+\texttt{ChernevCayley.a\_order25} proves the minimum by the displayed
+witness and certificates for equality patterns of two products.
+
+The lemma \texttt{at\_most\_two\_realizes\_both\_prime\_sq} in that file
+proves existence in both groups for realizable fillings of at most two
+cells at prime squares $p^2$ with $p\ge5$.
+
+The related file
+\href{https://github.com/the-omega-institute/trureturing/blob/5ce70565a3a69a609938120b0ac335038c632509/D5/S3/FiniteGroups/CayleyTables/ChernevCayleyPrimeSquareLowerBound.lean}{\texttt{ChernevCayleyPrimeSquareLowerBound.lean}}
+contains the prime-square version of the determinant argument.
+Its lemma \texttt{CayleySmallMatrix.card\_solutions} counts solutions
+of the linear equations before injectivity is imposed. For prime $p$
+with $2^k<p$ and $\binom{3k}{2}<p^2$, the theorem
+\texttt{ChernevCayley.succ\_le\_a\_prime\_sq} gives a lower bound of
+$k+1$ cells for identification at order $p^2$.
+
+Under its prime divisor condition, Theorem~\ref{count} counts bijections
+by including every set of coincidences in~\eqref{formula}.
+This formula and the corollaries have written proofs.
+
+The accompanying \texttt{check.py} compares the frequencies of
+two-product patterns at order~25. It records which of the six places
+in $(a,b,a+b,c,d,c+d)$ have equal values as $a,b,c,d$ range over
+each group. For a given pair of entries involving $m$ labels, a tuple
+with exactly the required equalities specifies one assignment of those
+labels. Each such assignment extends to $(25-m)!$ bijections.
+It also checks each starting value of the three-product construction
+and counts agreements in the balanced-digit and diagonal examples.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{CC} Andrey M. Chernev and Nikolay A. Chernev,
+\emph{On the Smallest Cayley Table Fill That Uniquely Determines a Group},
+\href{https://arxiv.org/pdf/2611.25532v1}{arXiv:2611.25532v1} (2026).
+\bibitem{OEIS} Andrey Chernev, \emph{Minimum number of filled Cayley table cells for unique identification of a group of order $n$},
+\href{https://oeis.org/A387855/internal}{OEIS A387855}, revision~44 (23 November 2026).
+\bibitem{WW} Ian M. Wanless and Bridget S. Webb,
+\emph{Small Partial Latin Squares that Cannot be Embedded in a Cayley Table},
+\href{https://arxiv.org/pdf/1504.08101v1}{arXiv:1504.08101v1} (2015).
+\bibitem{V} Manny Villegas, \emph{Five-cell patterns in relabelled ring multiplication tables},
+\href{https://arxiv.org/pdf/2612.25891v1}{arXiv:2612.25891v1} (2026).
+\bibitem{Alon} Noga Alon, \emph{Minimizing the number of carries in addition},
+\href{https://arxiv.org/pdf/1209.1131v1}{arXiv:1209.1131v1} (2012).
+\bibitem{Dr} Ale\v{s} Dr\'apal, \emph{On distances of 2-groups and 3-groups},
+in \emph{Groups St Andrews 2001 in Oxford}, vol.~1, pp.~143--149 (2003).
+\href{https://doi.org/10.1017/CBO9780511542770.018}{doi:10.1017/CBO9780511542770.018}.
+\bibitem{ILY} G\'abor Ivanyos, Fran\c{c}ois Le Gall and Yuichi Yoshida,
+\emph{On the distance between non-isomorphic groups},
+\href{https://arxiv.org/pdf/1107.0133v2}{arXiv:1107.0133v2} (2011).
+\end{thebibliography}
+\endgroup
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
