@@ -5,13 +5,15 @@
 Counting labellings gives a minimum of three cells at order 25 for the Cayley table problem of Chernev and Chernev (arXiv:2611.25532v1, Section 6, p. 7). Three products can force an element of order 25. Any two entries admit equally many labellings in the two groups. More generally, for abelian groups of order n, the counts agree on any k entries if each prime divisor of n exceeds 2^k. At order 25, if all observations must be on the diagonal and identify every labelled group, the minimum is 21.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25564171](https://doi.org/10.5281/zenodo.25564171)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25564170](https://doi.org/10.5281/zenodo.25564170)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [chernev-chernev-2026-cayley-order-25](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chernev-chernev-2026-cayley-order-25?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/chernev-chernev-2026-cayley-order-25?version=2
+Haobo Ma, Wenlin Zhang (2026). Three cells are optimal for Chernev and Chernev's Cayley table problem at order 25. Mathesis, version 2. https://doi.org/10.5281/zenodo.25564171
 
 ## Statement progress
 
